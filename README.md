@@ -1,6 +1,6 @@
 # Golden Gate World
 
-[Play Golden Gate World](https://glowbom.com/apps/world/)
+[Play Golden Gate World](https://glowbom.com/apps/world/) · [View the launch post on X](https://x.com/jacobilin/status/2138233393695625408)
 
 Go from backpacker to ultramarathon runner in SF. Open up the full route from the Bay Bridge to the Golden Gate. You can also give a coding agent a video of your city and create your own world.
 
