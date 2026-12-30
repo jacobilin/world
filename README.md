@@ -6,7 +6,15 @@ Go from backpacker to ultramarathon runner in SF. Open up the full route from th
 
 We built this game from three walks filmed in San Francisco. The routes are shorter than the real walks and the terrain is approximate.
 
-## Choose a route
+## Create a city from a walk
+
+Choose **Copy instructions** below the game. Paste the instructions into an agent that can view video and create files. Attach your walk and ask it to turn the route into a World ZIP. Choose **Import ZIP** to try it. **Save as copy** keeps a separate run and **Cancel** restores your previous world.
+
+For a ready example choose **Customize** → **Try Kavala**. Start at the harbor before sunrise, follow the seafront to the beach and run back. Open **Route and scenery** in a saved copy to edit the path, light and scenery. See the [tutorial](WALKTHROUGH.md) and [map format](FORMAT.md).
+
+A new map is an approximation of one walk in both directions. The agent estimates the path and places objects. World builds the 3D scene from those settings. The video stays out of the game and ZIP.
+
+## Choose a route in San Francisco
 
 Choose a direction in the results or open **Medals** and choose **Start selected route**. Changing routes ends an unfinished timed run after you confirm. You keep your medals, best times, points and equipment.
 
