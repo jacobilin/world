@@ -6,6 +6,8 @@ Go from backpacker to ultramarathon runner in SF. Open up the full route from th
 
 We built this game from three walks filmed in San Francisco. The routes are shorter than the real walks and the terrain is approximate.
 
+Watch the [Moves](https://x.com/jacobilin/status/2138348190156161134) and [Swap](https://x.com/jacobilin/status/2138335025145819439) demos on X.
+
 ## Create a city from a walk
 
 Choose **Copy instructions** below the game. Paste the instructions into an agent that can view video and create files. Attach your walk and ask it to turn the route into a World ZIP. Choose **Import ZIP** to try it. **Save as copy** keeps a separate run and **Cancel** restores your previous world.
