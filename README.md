@@ -1,0 +1,90 @@
+# Golden Gate World
+
+[Play Golden Gate World](https://glowbom.com/apps/world/)
+
+Go from backpacker to ultramarathon runner in SF. Open up the full route from the Bay Bridge to the Golden Gate. You can also give a coding agent a video of your city and create your own world.
+
+We built this game from three walks filmed in San Francisco. The routes are shorter than the real walks and the terrain is approximate.
+
+## Choose a route
+
+Choose a direction in the results or open **Medals** and choose **Start selected route**. Changing routes ends an unfinished timed run after you confirm. You keep your medals, best times, points and equipment.
+
+| Route | Run either way | Opens in the starter |
+| --- | --- | --- |
+| Bridge | Fort Point to Battery Spencer | Start here |
+| City | Fort Point to California and Larkin | 2 crossings |
+| City to Bay | California and Larkin to the Bay Bridge waterfront | 2 crossings |
+| Waterfront | Bay Bridge waterfront to Hopper’s Hands | 3 crossings including City to Bay either way |
+| Full run | California and Larkin to Battery Spencer | 4 crossings including City both ways |
+| Bridge to Bridge | Bay Bridge waterfront to Battery Spencer | 4 crossings including Waterfront either way |
+
+From California Street, follow the guide left at Fort Mason for the Golden Gate or right for Aquatic Park. The eastern path runs past Fisherman’s Wharf, loops around Pier 39 and follows the Embarcadero past the Ferry Building. Finish on the shore looking across the Bay Bridge.
+
+Short runs have three markers. Waterfront and Full run have five. Bridge to Bridge has seven, with a single clock and splits at Fort Mason and Fort Point. Each finish adds one crossing toward titles. Full run and Bridge to Bridge count as two game miles. Every other route counts as one. First visits in each direction beyond the initial bridge are free of obstacles. The scenery has no traffic or pedestrians.
+
+When Bridge to Bridge opens, **Medals** also offers **Free Run from Fort Mason**. Explore without a clock or obstacles. Open **Directions** to choose a destination from your current position. **Resume timed run** restores your paused race. Only the race is saved between sessions.
+
+## Play
+
+- Move to start the clock. Collect every gold marker and reach the finish. On the bridge return, round the fence at Hopper’s Hands and return to the starting line.
+- Hold W, the up arrow or the touch pad forward to follow the trail. Turn or step sideways to explore. Face along the trail and move forward to rejoin it. With reduced motion, steer around bends yourself.
+- Move with WASD or arrow keys. Hold Shift to run and press Space to jump. Drag the view or press Q and E to turn.
+- On a touchscreen, drag the pad to move. Push it to the edge to run. Swipe on the view to look around. Tap Jump to jump.
+- Walk or rest to recover stamina. Allow room to stop in rain. Jump or step around cyclists, tour groups, photo stops and gulls to avoid time penalties. Encounters start on crossing four.
+- Choose **?** for help. Opening a menu pauses the clock. Press R or choose **Return to start** to recover your position. You keep the time and markers from this run.
+
+## Choose a runner
+
+Choose **Customize** and **Try Cat Runner** for a four-legged runner with a higher jump. Choose **Save as copy** to start its own game. **Cancel** returns to your previous run. The original World still starts with the human traveler.
+
+To make your own version, open **Customize** and scroll to **Running game**.
+
+- **Runner** changes the human, cat, dragon or robot, their proportions, colors and accessories. **Follow upgrades** keeps the original backpack progression.
+- **Animation** changes how the runner steps, leans, swings, jumps and lands. The animals trot and gallop. The dragon stretches its wings when it jumps.
+- **Jump and movement** changes how high the runner jumps, how long it stays in the air, how quickly it turns and how much time it needs to speed up or stop.
+
+Choose **Preview** to try the controls. The route, collision shape and marker locations stay the same for all four heroes. The [setup guide](FORMAT.md#runner-animation-and-movement) explains the settings and ranges.
+
+## Sound
+
+Tap the game or press a movement key to start the music. Open the speaker beside **?** to adjust **Music** and **Sound effects** independently. Mute keeps your previous volume. Adjusting effects plays a sample. The clock pauses while you choose. The browser remembers these settings across World copies.
+
+Each crossing plays a version of “Love This Better Than LA” by frenesimelodico. The starter rotates through Original, Nylon and Instrumental. Choose Shuffle or a favorite version under **Soundtrack**. Day, sunset and rain each have their own background sounds. Listen for footsteps, jumps, obstacles, gold markers, splits, upgrades, medals and new titles.
+
+To share a mix, open **Customize** and expand **Sound defaults**. Change the playlist, levels and sounds for each event. **Built-in audio** starts on **Stream from Glowbom**. World loads recordings from `audio.glowbom.com` as you play, including in local previews. You can keep running if the connection drops. Choose **Off** to stop using the Glowbom library.
+
+Optional custom track links travel with the setup. The browser asks before loading those tracks. Choose **Use setup defaults** in Sound to remove your personal overrides. See the [audio settings](FORMAT.md#music-and-sound-effects).
+
+In the Godot editor, press M to mute music or N to mute effects. Use the left and right bracket keys to lower or raise the music. Hold Shift with those keys to adjust effects.
+
+## Earn medals
+
+Finish for points and a bronze, silver or gold medal. Faster times earn more points. Buy one upgrade after each finish or keep your points for later. New gear changes your runner’s appearance and pace, stamina or grip. The starter cycles through day, sunset and rainy night.
+
+Open **Medals** to see target times and your best finish on each crossing. Replay a route with your current gear to improve the medal. A replay earns points and keeps your place in the journey. Starting a replay during a run asks you to give up that unfinished attempt.
+
+Earn titles on crossings 3, 6, 13, 26 and 50. Download the Marathon Runner card on crossing 26 or later from the medal wall. Keep running for as long as you like.
+
+## Make a copy
+
+Choose **Customize** to edit the rules and appearance or try Sun Bay. Expand **Customize with an agent** for **Copy instructions** and **Export ZIP**. Choose **Import ZIP**, try the preview and select **Save as copy** to start a separate journey. **Cancel** restores your previous game.
+
+This browser saves each copy’s position, clock, gear, points, medals and best times. Clearing site data removes them. ZIP files and copied instructions include only the [settings](FORMAT.md). Older setups inherit the starter rules. Earlier untimed walks stay separate from the race.
+
+## Edit the game
+
+To build your own route, give a coding agent this project and a video of your walk. Ask it to follow the turns in the video and recreate the landmarks along the way.
+
+Open `project.godot` from the repository or the extracted source ZIP in Godot 4.7.2 and press F5. The native scene uses starter.json and stores its own progress in user://world-running-v1.json. At the finish press B to buy gear, Enter to continue or R to retry. Use the number keys, minus and equals to choose an unlocked direction as shown. Press F during an unfinished run to enter or leave Free Run when available. The web player adds touch controls, the medal wall, share cards, the setup editor and saved copies. See the [project book](project-book/README.md) for the map, character, camera and controls.
+
+Install the matching Godot web export templates. To test and build the browser version, run these commands from this folder with Python 3 and Godot on your path. Set the GODOT environment variable to the editor executable if needed.
+
+```sh
+godot --headless --import
+godot --headless --script res://tests/check.gd
+python3 -B build.py
+python3 -m http.server --bind 127.0.0.1 --directory dist 8080
+```
+
+Open http://127.0.0.1:8080/ in a WebGL 2 browser. The build includes the runtime credits in licenses.txt. Add new source files to the build list before exporting.

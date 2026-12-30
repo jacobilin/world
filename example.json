@@ -1,0 +1,327 @@
+{
+  "app": "world",
+  "version": 1,
+  "config": {
+    "title": "Golden Hour",
+    "district": "Sun Bay",
+    "landmarks": [
+      "Sunset shore",
+      "Mango crossing",
+      "Ochre ridge"
+    ],
+    "time": "sunset",
+    "sky": "#8c73c1",
+    "water": "#6672aa",
+    "buildings": [
+      "#f9cba2",
+      "#e98370",
+      "#fac367",
+      "#ba9edb"
+    ],
+    "jacket": "#146572",
+    "theme": {
+      "accent": "#753b7b"
+    },
+    "game": {
+      "walkSpeed": 5,
+      "runSpeed": 9.2,
+      "stamina": 120,
+      "recovery": 3,
+      "tiredSpeed": 6.4,
+      "miles": 1,
+      "weather": [
+        {
+          "time": "sunset",
+          "speed": 1.08,
+          "grip": 1
+        },
+        {
+          "time": "day",
+          "speed": 1,
+          "grip": 1
+        },
+        {
+          "time": "rain",
+          "speed": 0.96,
+          "grip": 0.7
+        }
+      ],
+      "medals": {
+        "gold": 130,
+        "silver": 160
+      },
+      "points": {
+        "finish": 150,
+        "perSecond": 3
+      },
+      "difficulty": {
+        "seconds": 1,
+        "minimum": 0.8,
+        "extraEvery": 3,
+        "maxCharacters": 8
+      },
+      "upgrades": [
+        {
+          "name": "Sun hat",
+          "price": 120,
+          "speed": 0.2,
+          "stamina": 14,
+          "grip": 0,
+          "look": {
+            "capColor": "#f8af50"
+          }
+        },
+        {
+          "name": "Coastal jersey",
+          "price": 220,
+          "speed": 0.7,
+          "stamina": 8,
+          "grip": 0,
+          "look": {
+            "shirt": true,
+            "shirtColor": "#228d89"
+          }
+        },
+        {
+          "name": "Trail shoes",
+          "price": 370,
+          "speed": 0.9,
+          "stamina": 0,
+          "grip": 0.3,
+          "look": {
+            "shoes": true,
+            "shoeColor": "#582839"
+          }
+        }
+      ],
+      "characters": [
+        {
+          "type": "gull",
+          "name": "Harbor gull",
+          "color": "#ffe9bd",
+          "first": 2,
+          "count": 2,
+          "seconds": 1
+        },
+        {
+          "type": "photo",
+          "name": "Golden hour photo",
+          "color": "#d75240",
+          "first": 5,
+          "count": 1,
+          "seconds": 4
+        }
+      ],
+      "titles": [
+        {
+          "name": "Sun Chaser",
+          "crossings": 1,
+          "celebrate": false
+        },
+        {
+          "name": "Golden Sprinter",
+          "crossings": 5,
+          "celebrate": false
+        },
+        {
+          "name": "Sun Bay Champion",
+          "crossings": 10,
+          "celebrate": true
+        }
+      ],
+      "routes": {
+        "city": {
+          "name": "Harbor streets",
+          "unlock": 1,
+          "gold": 145,
+          "silver": 194,
+          "miles": 1.25
+        },
+        "full": {
+          "name": "Sun Bay end to end",
+          "unlock": 3,
+          "gold": 293,
+          "silver": 370,
+          "miles": 2.25
+        },
+        "bay": {
+          "name": "Market to Pier",
+          "unlock": 1,
+          "gold": 195,
+          "silver": 257,
+          "miles": 1
+        },
+        "waterfront": {
+          "name": "Harbor walk",
+          "unlock": 2,
+          "gold": 225,
+          "silver": 294,
+          "miles": 1.25
+        },
+        "both": {
+          "name": "Twin bridges",
+          "unlock": 3,
+          "gold": 376,
+          "silver": 487,
+          "miles": 2.25
+        },
+        "landmarks": [
+          "Harbor park",
+          "Sunset steps",
+          "Market Square"
+        ],
+        "bayLandmarks": [
+          "Cove park",
+          "Sun Pier",
+          "Ferry hall",
+          "East Bridge"
+        ],
+        "quietFirst": true
+      },
+      "audio": {
+        "library": "https://audio.glowbom.com/apps/world/",
+        "musicVolume": 30,
+        "effectsVolume": 22,
+        "mode": "instrumental",
+        "playlist": [
+          "original",
+          "nylon",
+          "instrumental"
+        ],
+        "sources": {},
+        "ambience": {
+          "day": {
+            "clip": "day",
+            "volume": 24
+          },
+          "sunset": {
+            "clip": "sunset",
+            "volume": 35
+          },
+          "rain": {
+            "clip": "rain",
+            "volume": 24
+          }
+        },
+        "effects": {
+          "left": {
+            "clip": "left",
+            "volume": 23,
+            "pitch": 1
+          },
+          "right": {
+            "clip": "right",
+            "volume": 12,
+            "pitch": 1
+          },
+          "jump": {
+            "clip": "jump",
+            "volume": 20,
+            "pitch": 1
+          },
+          "land": {
+            "clip": "land",
+            "volume": 31,
+            "pitch": 0.88
+          },
+          "bike": {
+            "clip": "bike",
+            "volume": 31,
+            "pitch": 1
+          },
+          "tourists": {
+            "clip": "tourists",
+            "volume": 62,
+            "pitch": 1
+          },
+          "photo": {
+            "clip": "photo",
+            "volume": 60,
+            "pitch": 1
+          },
+          "gull": {
+            "clip": "gull",
+            "volume": 34,
+            "pitch": 1
+          },
+          "gear": {
+            "clip": "gear",
+            "volume": 70,
+            "pitch": 1
+          },
+          "marker": {
+            "clip": "medal",
+            "volume": 24,
+            "pitch": 1.4
+          },
+          "split": {
+            "clip": "marker",
+            "volume": 42,
+            "pitch": 1.24
+          },
+          "bronze": {
+            "clip": "medal",
+            "volume": 55,
+            "pitch": 0.82
+          },
+          "silver": {
+            "clip": "medal",
+            "volume": 55,
+            "pitch": 0.96
+          },
+          "gold": {
+            "clip": "medal",
+            "volume": 55,
+            "pitch": 1.12
+          },
+          "title": {
+            "clip": "title",
+            "volume": 40,
+            "pitch": 1
+          },
+          "celebration": {
+            "clip": "medal",
+            "volume": 34,
+            "pitch": 1.5
+          },
+          "unlock": {
+            "clip": "marker",
+            "volume": 32,
+            "pitch": 1.18
+          }
+        }
+      },
+      "hero": {
+        "model": "human",
+        "accessory": "auto",
+        "height": 1,
+        "width": 1,
+        "headSize": 1,
+        "skinColor": "#bc876b",
+        "hairColor": "#342923",
+        "beard": true,
+        "coatColor": "#d87932",
+        "accentColor": "#ffe0a1"
+      },
+      "animation": {
+        "walkCadence": 1,
+        "runCadence": 1,
+        "stride": 1,
+        "armSwing": 1,
+        "lean": 1,
+        "bounce": 1,
+        "idle": 1,
+        "tailSwing": 1,
+        "jumpTuck": 1,
+        "landing": 0
+      },
+      "movement": {
+        "jumpHeight": 1,
+        "gravity": 19,
+        "acceleration": 0,
+        "braking": 0,
+        "turnSpeed": 1
+      }
+    }
+  }
+}

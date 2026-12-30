@@ -1,0 +1,12 @@
+# World streams recordings from R2.
+*.mp3
+*.wav
+
+# Local builds, editor files and original footage
+/dist/
+.godot/
+.DS_Store
+__pycache__/
+*.pyc
+*.mp4
+.env
