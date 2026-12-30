@@ -54,6 +54,16 @@ To make your own version, open **Customize** and scroll to **Running game**.
 
 Choose **Preview** to try the controls. The route, collision shape and marker locations stay the same for all four heroes. The [setup guide](FORMAT.md#runner-animation-and-movement) explains the settings and ranges.
 
+## Animate your runner
+
+Choose **Customize** and **Try gestures**. Tap **Jump** or press Space several times. The runner picks a different move each time. Choose **Save as copy** to keep it or **Cancel** to go back. The example keeps your route and uses a human if your current runner is a cat or dragon.
+
+For your own moves, open **Customize with an agent** in the game. Choose **Copy instructions** and give them to an agent that can inspect video. Attach your recording and tell it when to play each move.
+
+> Recreate each gesture in this video. Choose a random gesture for each jump without repeating the last one. Keep my city, music, stride and jump height.
+
+Choose **Import ZIP** to preview the result. Under **Custom motions**, change when to play the clips and how to choose one. You can also edit the [keyframes](FORMAT.md#custom-motions) or start with the [gesture example](gestures.json). The setup contains joint angles and timing. The footage stays out of the ZIP.
+
 ## Sound
 
 Tap the game or press a movement key to start the music. Open the speaker beside **?** to adjust **Music** and **Sound effects** independently. Mute keeps your previous volume. Adjusting effects plays a sample. The clock pauses while you choose. The browser remembers these settings across World copies.
