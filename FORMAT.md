@@ -175,6 +175,8 @@ Update these fields inside `config` to alternate two tracks, silence the gull an
 
 ### Optional linked music
 
+Kavala and Drama use the built-in Greece recording. With the Glowbom library enabled, setting all three source slots to the exact library URL `https://audio.glowbom.com/apps/world/greece.mp3` keeps Greece playing on every crossing, including for players with a saved soundtrack preference. This also works for earlier ZIPs using those settings. Volume and mute still apply.
+
 Use only audio you have permission to share. Add a direct public HTTPS link under `sources.original`, `sources.nylon` or `sources.instrumental` to offer a replacement for that track. For example, set `sources.nylon` to `https://music.example.org/trail.mp3`. The player can choose **Allow linked music** in Sound. Before approval or if a link fails, the browser follows the built-in audio setting. The Godot editor skips custom links.
 
 Use a public domain name and a path, at most 1,024 characters total. Leave out sign-in details, query strings, fragments, redirects and ports other than 443. Avoid private or expiring links. The setup ZIP and copied instructions include these URLs. The host must return a playable audio file of at most 20 MiB with an audio content type and allow the game's origin to read the file with CORS. For R2, use a public bucket with a custom domain and allow GET for the game origin.
